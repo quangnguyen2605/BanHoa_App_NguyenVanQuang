@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "820951057976",
+    "project_id": "banhoa-3f7cc",
+    "storage_bucket": "banhoa-3f7cc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820951057976:android:96dedf226a51377b3788cd",
+        "android_client_info": {
+          "package_name": "com.example.banhoa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_-jyvs4GHHzF5KyRzTWcbAXTpJO9Hj2w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
